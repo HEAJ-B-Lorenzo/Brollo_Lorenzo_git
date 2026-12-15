@@ -7,6 +7,22 @@
 atlas = ExtResource("1_v0iea")
 region = Rect2(0, 0, 72, 96)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_6t5aa"]
+atlas = ExtResource("1_v0iea")
+region = Rect2(0, 96, 72, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vgqql"]
+atlas = ExtResource("1_v0iea")
+region = Rect2(72, 96, 72, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fkybt"]
+atlas = ExtResource("1_v0iea")
+region = Rect2(144, 96, 72, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x3wgy"]
+atlas = ExtResource("1_v0iea")
+region = Rect2(72, 96, 72, 96)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_f60y1"]
 animations = [{
 "frames": [{
@@ -16,18 +32,38 @@ animations = [{
 "loop": 1,
 "name": &"Idle",
 "speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6t5aa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vgqql")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fkybt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x3wgy")
+}],
+"loop": 1,
+"name": &"Walk",
+"speed": 5.0
 }]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_rtjnd"]
 radius = 35.0
 height = 94.0
 
-[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1046127218]
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1046127218 node_paths=PackedStringArray("animated_sprite_2d")]
 script = ExtResource("1_cvnsp")
+animated_sprite_2d = NodePath("AnimatedSprite2D")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=899554146]
 sprite_frames = SubResource("SpriteFrames_f60y1")
-animation = &"Idle"
+animation = &"Walk"
+autoplay = "Walk"
+frame_progress = 0.7259802
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=347557702]
 position = Vector2(2, 0)

@@ -2,7 +2,6 @@
 
 [ext_resource type="PackedScene" uid="uid://dlfyhbommau0v" path="res://Scenes/player.tscn" id="1_jjgbg"]
 [ext_resource type="Texture2D" uid="uid://ccgdhehstnybw" path="res://Assets/tiles_spritesheet.png" id="2_bo1nx"]
-[ext_resource type="PackedScene" uid="uid://cbs1s4hwd2v2d" path="res://Scenes/coin.tscn" id="3_8gbba"]
 [ext_resource type="PackedScene" uid="uid://bc4quq6wxvrr0" path="res://Scenes/deadzone.tscn" id="4_jjvhh"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1rd0i"]
@@ -219,12 +218,6 @@ shape = SubResource("RectangleShape2D_fw0oj")
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=472651430]
 tile_map_data = PackedByteArray("AAAQAAkAAAAHAAMAAAAPAAkAAAAHAAMAAAAOAAkAAAAHAAMAAAANAAkAAAAHAAMAAAAMAAkAAAAHAAMAAAALAAkAAAAHAAMAAAAKAAkAAAAHAAMAAAAJAAkAAAAHAAMAAAAIAAkAAAAHAAMAAAAHAAkAAAAHAAMAAAAGAAkAAAAHAAMAAAAFAAkAAAAHAAMAAAAEAAkAAAAHAAMAAAADAAkAAAAHAAMAAAACAAkAAAAHAAMAAAABAAkAAAAHAAMAAAAAAAkAAAAHAAMAAAD//wkAAAAHAAMAAAABAAcAAAAHAAgAAAAGAAcAAAAHAAkAAAAMAAcAAAAHAAkAAAAJAAcAAAAHAAcAAAANAAcAAAAHAAgAAAAOAAcAAAAHAAcAAAAHAAcAAAAHAAgAAAAIAAcAAAAHAAgAAAACAAcAAAAHAAgAAAAAAAcAAAAHAAgAAAD//wcAAAAHAAgAAAADAAcAAAAHAAcAAAA=")
 tile_set = SubResource("TileSet_rtjnd")
-
-[node name="Coin" parent="." unique_id=274476881 instance=ExtResource("3_8gbba")]
-position = Vector2(436, 116)
-
-[node name="Coin2" parent="." unique_id=1310037135 instance=ExtResource("3_8gbba")]
-position = Vector2(868, 151)
 
 [node name="Deadzone" parent="." unique_id=1527200558 instance=ExtResource("4_jjvhh")]
 position = Vector2(8, 659)

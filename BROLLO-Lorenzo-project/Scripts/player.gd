@@ -3,6 +3,7 @@ extends CharacterBody2D
 
 @export var Speed = 400.0
 const JUMP_VELOCITY = -400.0
+@export var animated_sprite_2d: AnimatedSprite2D
 
 
 func _physics_process(delta: float) -> void:
@@ -17,6 +18,16 @@ func _physics_process(delta: float) -> void:
 	# Get the input direction and handle the movement/deceleration.
 	# As good practice, you should replace UI actions with custom gameplay actions.
 	var direction := Input.get_axis("ui_left", "ui_right")
+	
+	if direction > 0:
+		animated_sprite_2d.play("Walk")
+		animated_sprite_2d.flip_h = false
+	elif direction < 0:
+		animated_sprite_2d.play("Walk")
+		animated_sprite_2d.flip_h = true
+	else:
+		animated_sprite_2d.play("Idle")
+	
 	if direction:
 		velocity.x = direction * Speed
 	else:
