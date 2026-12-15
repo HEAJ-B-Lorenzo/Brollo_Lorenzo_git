@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://dlfyhbommau0v" path="res://Scenes/player.tscn" id="1_jjgbg"]
 [ext_resource type="Texture2D" uid="uid://ccgdhehstnybw" path="res://Assets/tiles_spritesheet.png" id="2_bo1nx"]
+[ext_resource type="PackedScene" uid="uid://cbs1s4hwd2v2d" path="res://Scenes/coin.tscn" id="3_8gbba"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1rd0i"]
 size = Vector2(20, 683)
@@ -198,8 +199,8 @@ sources/0 = SubResource("TileSetAtlasSource_8gbba")
 
 [node name="Main" type="Node2D" unique_id=891285109]
 
-[node name="CharacterBody2D" parent="." unique_id=1046127218 instance=ExtResource("1_jjgbg")]
-position = Vector2(532, 104)
+[node name="Player" parent="." unique_id=1046127218 instance=ExtResource("1_jjgbg")]
+position = Vector2(68, 441)
 
 [node name="Wall_Right" type="StaticBody2D" parent="." unique_id=2100248527]
 
@@ -216,3 +217,9 @@ shape = SubResource("RectangleShape2D_fw0oj")
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=472651430]
 tile_map_data = PackedByteArray("AAAQAAkAAAAHAAMAAAAPAAkAAAAHAAMAAAAOAAkAAAAHAAMAAAANAAkAAAAHAAMAAAAMAAkAAAAHAAMAAAALAAkAAAAHAAMAAAAKAAkAAAAHAAMAAAAJAAkAAAAHAAMAAAAIAAkAAAAHAAMAAAAHAAkAAAAHAAMAAAAGAAkAAAAHAAMAAAAFAAkAAAAHAAMAAAAEAAkAAAAHAAMAAAADAAkAAAAHAAMAAAACAAkAAAAHAAMAAAABAAkAAAAHAAMAAAAAAAkAAAAHAAMAAAD//wkAAAAHAAMAAAAPAAcAAAAHAAgAAAAGAAcAAAAHAAcAAAD//wcAAAAHAAkAAAAKAAcAAAAHAAkAAAAQAAcAAAAHAAcAAAAOAAcAAAAHAAgAAAANAAcAAAAHAAgAAAAMAAcAAAAHAAgAAAALAAcAAAAHAAgAAAAFAAcAAAAHAAgAAAAEAAcAAAAHAAgAAAADAAcAAAAHAAgAAAACAAcAAAAHAAgAAAABAAcAAAAHAAgAAAAAAAcAAAAHAAgAAAA=")
 tile_set = SubResource("TileSet_rtjnd")
+
+[node name="Coin" parent="." unique_id=274476881 instance=ExtResource("3_8gbba")]
+position = Vector2(436, 116)
+
+[node name="Coin2" parent="." unique_id=1310037135 instance=ExtResource("3_8gbba")]
+position = Vector2(868, 151)

@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://cbs1s4hwd2v2d"]
+
+[ext_resource type="Texture2D" uid="uid://dgqwt0uow48wr" path="res://Assets/items_spritesheet.png" id="1_2qo34"]
+[ext_resource type="Script" uid="uid://cnkj43s3c2jqw" path="res://Scripts/coin.gd" id="1_jgi06"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_rtjnd"]
+radius = 18.027756
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1rd0i"]
+radius = 23.021729
+
+[node name="RigidBody2D" type="RigidBody2D" unique_id=274476881]
+position = Vector2(-1, 0)
+script = ExtResource("1_jgi06")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=514467967]
+texture = ExtResource("1_2qo34")
+region_enabled = true
+region_rect = Rect2(303.95056, 377.79895, 38.130066, 36.691193)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2139073356]
+shape = SubResource("CircleShape2D_rtjnd")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1010953299]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1262697151]
+shape = SubResource("CircleShape2D_1rd0i")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
