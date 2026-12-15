@@ -1,8 +1,23 @@
 [gd_scene format=3 uid="uid://cdjh4f3jnnj4l"]
 
+[ext_resource type="PackedScene" uid="uid://dlfyhbommau0v" path="res://Scenes/player.tscn" id="1_jjgbg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rtjnd"]
+size = Vector2(1205, 45)
+
 [node name="Main" type="Node2D" unique_id=891285109]
 
 [node name="TextEdit" type="TextEdit" parent="." unique_id=1295972187]
 offset_right = 8.0
 offset_bottom = 8.0
 text = "YOUR WELCOME"
+
+[node name="CharacterBody2D" parent="." unique_id=1046127218 instance=ExtResource("1_jjgbg")]
+position = Vector2(532, 104)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1646980298]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=224058755]
+position = Vector2(570.5, 651.5)
+shape = SubResource("RectangleShape2D_rtjnd")
+debug_color = Color(2.117753e-06, 0.5828455, 0.7910806, 0.41960785)

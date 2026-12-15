@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cspds22tas6f8"]
 
-[ext_resource type="Script" uid="uid://dea5ani0swhw5" path="res://scripts/Buttons/QuitGame.gd" id="1_qwnig"]
-[ext_resource type="Script" uid="uid://t2vobr2ef8ue" path="res://scripts/Buttons/PlayGame.gd" id="1_yonvy"]
+[ext_resource type="Script" uid="uid://dea5ani0swhw5" path="res://Scripts/Buttons/QuitGame.gd" id="1_qwnig"]
+[ext_resource type="Script" uid="uid://t2vobr2ef8ue" path="res://Scripts/Buttons/PlayGame.gd" id="1_yonvy"]
 
 [node name="MainMenu" type="Control" unique_id=1312338336]
 layout_mode = 3
