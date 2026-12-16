@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://d0rmla43fl4cv"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_rtjnd"]
+font_size = 60
+
+[node name="Score" type="Label" unique_id=1976080552]
+offset_right = 153.0
+offset_bottom = 51.0
+text = "0"
+label_settings = SubResource("LabelSettings_rtjnd")
