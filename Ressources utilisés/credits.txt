@@ -1,0 +1,4 @@
+Vidéo de Youtube "Bertrand . Tech": https://www.youtube.com/watch?v=cL5R3HioF8A
+Pack d'assets de la vidéo: https://avecbertrand.tech/tuto-godot-4-debutant-creez-votre-premier-jeu-video-facilement-guide-complet/
+Assets visuel de Kenney: https://opengameart.org/content/platformer-art-deluxe
+Assets audio de Joth: https://opengameart.org/content/8bit-title-screen
