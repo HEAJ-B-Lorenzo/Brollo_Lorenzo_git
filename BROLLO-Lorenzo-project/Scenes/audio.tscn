@@ -1,0 +1,3 @@
+[gd_scene format=3 uid="uid://bga5qqd1wm0hd"]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" unique_id=718037678]
