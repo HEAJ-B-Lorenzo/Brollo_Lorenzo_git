@@ -3,6 +3,10 @@
 [ext_resource type="Texture2D" uid="uid://dgqwt0uow48wr" path="res://Assets/items_spritesheet.png" id="1_2qo34"]
 [ext_resource type="Script" uid="uid://cnkj43s3c2jqw" path="res://Scripts/coin.gd" id="1_jgi06"]
 
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_1phkf"]
+friction = 0.0
+bounce = 1.0
+
 [sub_resource type="CircleShape2D" id="CircleShape2D_rtjnd"]
 radius = 18.027756
 
@@ -11,6 +15,9 @@ radius = 23.021729
 
 [node name="RigidBody2D" type="RigidBody2D" unique_id=274476881]
 position = Vector2(-1, 0)
+physics_material_override = SubResource("PhysicsMaterial_1phkf")
+center_of_mass_mode = 1
+inertia = 0.25
 script = ExtResource("1_jgi06")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=514467967]

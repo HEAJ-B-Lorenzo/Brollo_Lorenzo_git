@@ -3,13 +3,13 @@
 [ext_resource type="Script" uid="uid://dxem5b8cc3r2r" path="res://Scripts/deadzone.gd" id="1_1phkf"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_rtjnd"]
-size = Vector2(1154, 93)
+size = Vector2(5909, 93)
 
 [node name="Deadzone" type="Area2D" unique_id=1527200558]
 script = ExtResource("1_1phkf")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=487955708]
-position = Vector2(567, 36.5)
+position = Vector2(-104.5, 36.5)
 shape = SubResource("RectangleShape2D_rtjnd")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
